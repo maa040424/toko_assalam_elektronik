@@ -1,0 +1,555 @@
+No;Kategori;"Kode Produk";"Nama Produk";Lokasi;Deskripsi;"Harga Pokok";"Harga Jual";"Harga Grosir";"Minimal Grosir";Stok;"Stok Jumlah";Dijual;Online;Satuan;"Nama Satuan";Varian;"Nama Varian";"Harga Online";"Harga Online Sebelum Promo";"Berat (Gram)";Diskon;"Limit Stok"
+1;Ac;;"Panasonic zn5ykp";;;2950500;3600000;3600000;0;Ya;4;Ya;Ya;0;;0;;3600000;;;0;0
+2;Ac;;T05ev5;;;3635000;3800000;3800000;0;Ya;0;Ya;Ya;0;;0;;3800000;;;0;0
+3;"Baterai ";;"BATERAI AA DYNAMAXX/DYNAMITE - P";;;44950;55000;55000;0;Ya;2;Ya;Ya;0;;0;;55000;;;0;0
+4;"Baterai ";;"BLENDER KAPSUL GSE";;;61000;75000;75000;0;Ya;5;Ya;Ya;0;;0;;75000;;;0;0
+5;"Baterai ";;"Coin Panasonic CR2032";;;4500;8000;8000;0;Ya;15;Ya;Ya;0;;0;;8000;;;0;0
+6;"Baterai ";;"Panasonic AA Alkaline";;;12750;20000;20000;0;Ya;5;Ya;Ya;0;;0;;20000;;;0;0
+7;Blender;;"BLENDER MYVO MBL 01 PUTIH";;;115000;135000;135000;0;Ya;5;Ya;Ya;0;;0;;135000;;;0;0
+8;Blender;;"BLENDER NT VIVA T11A";;;115000;135000;135000;0;Ya;3;Ya;Ya;0;;0;;135000;;;0;0
+9;Blender;;"Kapsul GSE";;;61000;75000;75000;0;Ya;3;Ya;Ya;0;;0;;75000;;;0;0
+10;Blender;;"Panasonic 355";;;585000;650000;650000;0;Ya;2;Ya;Ya;0;;0;;650000;;;0;0
+11;"Braket tv";;"Bracket tv jinlong JL 10T 15-45 INCH ";;;39000;50000;50000;0;Ya;20;Ya;Ya;0;;0;;50000;;;0;0
+12;"Braket tv";;"Jin long jl 10T 15-45";;;39000;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+13;Connector;;"LED selang jepit";;;6500;15000;15000;0;Ya;5;Ya;Ya;0;;0;;15000;;;0;0
+14;"Cup Sealer ";;"QME QMD1";;;660000;700000;700000;0;Ya;3;Ya;Ya;0;;0;;700000;;;0;0
+15;Fitting;;"Kombinasi cahaya";;;5100;10000;10000;0;Ya;12;Ya;Ya;0;;0;;10000;;;0;0
+16;Fitting;;"Plafon bulat mikotek";;;3600;8000;8000;0;Ya;10;Ya;Ya;0;;0;;8000;;;0;0
+17;Fitting;;"Plafon segi4 visero";;;3250;8000;8000;0;Ya;10;Ya;Ya;0;;0;;8000;;;0;0
+18;Jam;;"Standar s282 polos hitam ";;;46000;70000;70000;0;Ya;6;Ya;Ya;0;;0;;70000;;;0;0
+19;Kabel;;"Hyo Pian 2x0,75 hitam 50yard";;;152500;250000;250000;0;Ya;1;Ya;Ya;0;;0;;250000;;;0;0
+20;"Kipas angin";;"Advance 1805";;;250000;300000;300000;0;Ya;3;Ya;Ya;0;;0;;300000;;;0;0
+21;"Kipas angin";;"Berdiri 1605 16 inch 5 baling miyoshi";;;128000;150000;150000;0;Ya;6;Ya;Ya;0;;0;;150000;;;0;0
+22;"Kipas angin";;"Fleco F1+pendingin";;;83000;100000;100000;0;Ya;3;Ya;Ya;0;;0;;100000;;;0;0
+23;"Kipas angin";;"KIPAS FLECO F1 + PENDINGIN ";;;83000;100000;100000;0;Ya;5;Ya;Ya;0;;0;;100000;;;0;0
+24;"Kipas angin";;"Kipas jepit javotec 30W - 590";;;61000;75000;75000;0;Ya;5;Ya;Ya;0;;0;;75000;;;0;0
+25;"Kipas angin";;"Kipas jepit Kyzuku 5 Baling 29W";;;56000;70000;70000;0;Ya;5;Ya;Ya;0;;0;;70000;;;0;0
+26;"Kipas angin";;"Kipas jepit Kyzuku 5Baling 39w";;;55000;70000;70000;0;Ya;5;Ya;Ya;0;;0;;70000;;;0;0
+27;"Kipas angin";;"Kipas jepit Kyzuku 8 baling 48W";;;73000;85000;85000;0;Ya;6;Ya;Ya;0;;0;;85000;;;0;0
+28;"Kipas angin";;"Kipas mini  Advance HSF 60-P";;;62500;85000;85000;0;Ya;5;Ya;Ya;0;;0;;85000;;;0;0
+29;"Kipas angin";;"Kipas mini fleco F9";;;85000;100000;100000;0;Ya;5;Ya;Ya;0;;0;;100000;;;0;0
+30;"Kipas angin";;"Maspion 160s";;;311300;350000;350000;0;Ya;6;Ya;Ya;0;;0;;350000;;;0;0
+31;"Kipas angin";;"Maspion 1611sx";;;265000;300000;300000;0;Ya;6;Ya;Ya;0;;0;;300000;;;0;0
+32;"Kipas angin";;"Maspion 307";;;244100;270000;270000;0;Ya;6;Ya;Ya;0;;0;;270000;;;0;0
+33;"Kipas angin";;"Maspion 401";;;470000;525000;525000;0;Ya;15;Ya;Ya;0;;0;;525000;;;0;0
+34;Kulkas;;"Maspion 168le";;;1470000;1600000;1600000;0;Ya;3;Ya;Ya;0;;0;;1600000;;;0;0
+35;Kulkas;;"Polytron prw23mnx";;;2830000;2950000;2950000;0;Ya;0;Ya;Ya;0;;0;;2950000;;;0;0
+36;Kulkas;;"Sharp 236mn hs";;;2745000;2850000;2850000;0;Ya;1;Ya;Ya;0;;0;;2850000;;;0;0
+37;Kulkas;;"Sharp 326 xg";;;3970000;4100000;4100000;0;Ya;2;Ya;Ya;0;;0;;4100000;;;0;0
+38;"Kulkas box";;"Aqf 120mc";;;1860000;1950000;1950000;0;Ya;2;Ya;Ya;0;;0;;1950000;;;0;0
+39;"Kulkas box";;Cf210;;;2460000;2550000;2550000;0;Ya;2;Ya;Ya;0;;0;;2550000;;;0;0
+40;"Kulkas box";;Fcf266dw;;;2370000;2450000;2450000;0;Ya;2;Ya;Ya;0;;0;;2450000;;;0;0
+41;"Kulkas box";;Md0211mawh;;;2510000;2600000;2600000;0;Ya;2;Ya;Ya;0;;0;;2600000;;;0;0
+42;Lainnya;;"Ac akari A05tl88NLM pk";;;2385000;2500000;2500000;0;Ya;0;Ya;Ya;0;;0;;2500000;;;0;0
+43;Lainnya;;"Ac akari A09tl88LW";;;2885000;3000000;3000000;0;Ya;0;Ya;Ya;0;;0;;3000000;;;0;0
+44;Lainnya;;"AC AQUA AQAKR5FQDL";;;2440000;2600000;2600000;0;Ya;0;Ya;Ya;0;;0;;2600000;;;0;0
+45;Lainnya;;"AC Daikin 1pk Thailand ";;;4800000;4900000;4900000;0;Ya;0;Ya;Ya;0;;0;;4900000;;;0;0
+46;Lainnya;;"AC LG H05TN4";;;2515000;2650000;2650000;0;Ya;0;Ya;Ya;0;;0;;2650000;;;0;0
+47;Lainnya;;"Ac LG T05EV5";;;3735000;3800000;3800000;0;Ya;0;Ya;Ya;0;;0;;3800000;;;0;0
+48;Lainnya;;"AC midea 05CRN2X";;;2755000;2850000;2850000;0;Ya;0;Ya;Ya;0;;0;;2850000;;;0;0
+49;Lainnya;;"Ac panasonic ln5wkj";;;3687000;3950000;3950000;0;Ya;0;Ya;Ya;0;;0;;3950000;;;0;0
+50;Lainnya;;"Ac panasonic yn5wkj";;;3900000;4100000;4100000;0;Ya;0;Ya;Ya;0;;0;;4100000;;;0;0
+51;Lainnya;;"Ac Polytron 05VH";;;2575000;2700000;2700000;0;Ya;0;Ya;Ya;0;;0;;2700000;;;0;0
+52;Lainnya;;"Ac Samsung 05bghqasin";;;2583000;2700000;2700000;0;Ya;0;Ya;Ya;0;;0;;2700000;;;0;0
+53;Lainnya;;"AC Sharp 5bey";"Pasar tanjung sebrang bank BRI ";;2805000;2900000;2900000;0;Ya;3;Ya;Ya;0;2,850,000;0;;2900000;;;0;1
+54;Lainnya;;"AC Sharp AH A5BEY";;;2805000;2900000;2900000;0;Ya;1;Ya;Ya;0;;0;;2900000;;;0;0
+55;Lainnya;;"Air cooler sharp 55TY";;;1158000;1250000;1250000;0;Ya;0;Ya;Ya;0;;0;;1250000;;;0;0
+56;Lainnya;;"Autostar internasional ";;;70000;100000;100000;0;Ya;0;Ya;Ya;0;;0;;100000;;;0;0
+57;Lainnya;;"Autostar Internasional ";;;34000;40000;40000;0;Ya;4;Ya;Ya;0;;0;;40000;;;0;0
+58;Lainnya;;"Batrai coin panasonic CR2032P";;;4600;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+59;Lainnya;;"Batrai dynamaxx";;;40250;60000;60000;0;Ya;0;Ya;Ya;0;;0;;60000;;;0;0
+60;Lainnya;;"Bell pintu shigen sg 001DC";;;43000;70000;70000;0;Ya;0;Ya;Ya;0;;0;;70000;;;0;1
+61;Lainnya;;"Bell shigen SG682 2bell";;;62000;85000;85000;0;Ya;0;Ya;Ya;0;;0;;85000;;;0;0
+62;Lainnya;;"Blender Chopper pressure grinder";;;35000;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+63;Lainnya;;"Blender cosmos 281";;;266500;300000;300000;0;Ya;0;Ya;Ya;0;;0;;300000;;;0;0
+64;Lainnya;;"Blender cosmos 282G";;;300000;400000;400000;0;Ya;0;Ya;Ya;0;;0;;400000;;;0;0
+65;Lainnya;;"Blender cosmos 282P";;;270000;380000;380000;0;Ya;0;Ya;Ya;0;;0;;380000;;;0;0
+66;Lainnya;;"Blender Miyako 101GS";;;240000;270000;270000;0;Ya;0;Ya;Ya;0;;0;;270000;;;0;0
+67;Lainnya;;"Blender miyako 102GS";;;271000;300000;300000;0;Ya;0;Ya;Ya;0;;0;;300000;;;0;0
+68;Lainnya;;"Blender Miyako 151GF";;;258000;290000;290000;0;Ya;2;Ya;Ya;0;;0;;290000;;;0;0
+69;Lainnya;;"Blender Miyako 152GF";;;286000;330000;330000;0;Ya;1;Ya;Ya;0;;0;;330000;;;0;0
+70;Lainnya;;"Blender Philips 2042/10/13";;;488000;550000;550000;0;Ya;0;Ya;Ya;0;;0;;550000;;;0;0
+71;Lainnya;;"Blender Philips 2116";;;688000;725000;725000;0;Ya;0;Ya;Ya;0;;0;;725000;;;0;0
+72;Lainnya;;"Blender rinrei ";;;125000;150000;150000;0;Ya;0;Ya;Ya;0;;0;;150000;;;0;0
+73;Lainnya;;"Bor portabel bitec";;;350000;400000;400000;0;Ya;0;Ya;Ya;0;;0;;400000;;;0;0
+74;Lainnya;;"Box mcb 1 visero";;;1900;10000;10000;0;Ya;0;Ya;Ya;0;;0;;10000;;;0;0
+75;Lainnya;;"Braket ac";;;33500;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+76;Lainnya;;"Breaket tv gaxindo 26-55 inch";;;50000;75000;75000;0;Ya;0;Ya;Ya;0;;0;;75000;;;0;0
+77;Lainnya;;"Breaket tv standing size 14-40 (S)";;;650000;700000;700000;0;Ya;1;Ya;Ya;0;;0;;700000;;;0;0
+78;Lainnya;;"Breaket tv standing size 32-50 (M)";;;750000;800000;800000;0;Ya;0;Ya;Ya;0;;0;;800000;;;0;0
+79;Lainnya;;"Burner assy 502&602 kecil";;;17500;30000;30000;0;Ya;0;Ya;Ya;0;;0;;30000;;;0;0
+80;Lainnya;;"Burner assy 712 besar";;;17500;30000;30000;0;Ya;0;Ya;Ya;0;;0;;30000;;;0;0
+81;Lainnya;;"Burner ori kecil super";;;26500;35000;35000;0;Ya;10;Ya;Ya;0;;0;;35000;;;0;0
+82;Lainnya;;"Camping lamp AS20WW";;;60000;80000;80000;0;Ya;0;Ya;Ya;0;;0;;80000;;;0;0
+83;Lainnya;;"Chest aqua 200gc";;;2470000;2750000;2750000;0;Ya;1;Ya;Ya;0;;0;;2750000;;;0;1
+84;Lainnya;;"Chest aqua 332SD";;;5060000;5500000;5500000;0;Ya;0;Ya;Ya;0;;0;;5500000;;;0;0
+85;Lainnya;;"Chest aqua 550EC";;;5750000;6000000;6000000;0;Ya;0;Ya;Ya;0;;0;;6000000;;;0;0
+86;Lainnya;;"Chest freezer aqf 100gc";;;1890000;2000000;2000000;0;Ya;0;Ya;Ya;0;;0;;2000000;;;0;0
+87;Lainnya;;"Chest freezer aqf 150GC";;;2120000;2300000;2300000;0;Ya;0;Ya;Ya;0;;0;;2300000;;;0;0
+88;Lainnya;;"Chest freezer aqua 100GC";;;1890000;2050000;2050000;0;Ya;0;Ya;Ya;0;;0;;2050000;;;0;0
+89;Lainnya;;"Cup Sealer myoshi";;;690000;750000;750000;0;Ya;0;Ya;Ya;0;;0;;750000;;;0;0
+90;Lainnya;;"Cup sealer omicko";;;690000;750000;750000;0;Ya;0;Ya;Ya;0;;0;;750000;;;0;0
+91;Lainnya;;"Cup Sealer Q2";;;710000;770000;770000;0;Ya;0;Ya;Ya;0;;0;;770000;;;0;0
+92;Lainnya;;"Desk meiko Doraemon mk 12";;;76000;90000;90000;0;Ya;0;Ya;Ya;0;;0;;90000;;;0;0
+93;Lainnya;;"Desk meiko hello Kitty mk 10";;;76000;90000;90000;0;Ya;0;Ya;Ya;0;;0;;90000;;;0;0
+94;Lainnya;;"Dinamo kiaps Maspion  16";;;67500;100000;100000;0;Ya;0;Ya;Ya;0;;0;;100000;;;0;0
+95;Lainnya;;"Dispenser Miyako 186H";;;134000;160000;160000;0;Ya;0;Ya;Ya;0;;0;;160000;;;0;0
+96;Lainnya;;"Dispenser Miyako wdp300";;;915000;975000;975000;0;Ya;0;Ya;Ya;0;;0;;975000;;;0;0
+97;Lainnya;;"Dispenser Polytron PWC600";;;1475000;1600000;1600000;0;Ya;1;Ya;Ya;0;;0;;1600000;;;0;0
+98;Lainnya;;"Dispenser Polytron PWC615X";;;1735000;2000000;2000000;0;Ya;0;Ya;Ya;0;;0;;2000000;;;0;0
+99;Lainnya;;"Fan bell 33,5 M";;;16000;40000;40000;0;Ya;0;Ya;Ya;0;;0;;40000;;;0;0
+100;Lainnya;;"Flame gun 920YM";;;22000;40000;40000;0;Ya;0;Ya;Ya;0;;0;;40000;;;0;0
+101;Lainnya;;"FREEZER AQUA AQF-S6";;;3030000;3150000;3150000;0;Ya;0;Ya;Ya;0;;0;;3150000;;;0;0
+102;Lainnya;;"Freezer aqua s4";;;2670000;2800000;2800000;0;Ya;0;Ya;Ya;0;;0;;2800000;;;0;0
+103;Lainnya;;"Freezer LG 304BK";;;3260000;3300000;3300000;0;Ya;0;Ya;Ya;0;;0;;3300000;;;0;0
+104;Lainnya;;"Freezer Sharp 186hs";;;2840000;3000000;3000000;0;Ya;0;Ya;Ya;0;;0;;3000000;;;0;0
+105;Lainnya;;"Freezer Sharp 198hs";;;3510000;3650000;3650000;0;Ya;0;Ya;Ya;0;;0;;3650000;;;0;0
+106;Lainnya;;"Hobiku stand dan 18 3in1 kaki bulat";;;200000;230000;230000;0;Ya;0;Ya;Ya;0;;0;;230000;;;0;0
+107;Lainnya;;"Hobiku stand fan 16 kaki bukat H1668";;;120000;150000;150000;0;Ya;0;Ya;Ya;0;;0;;150000;;;0;0
+108;Lainnya;;"Jam alarm 1837 Doraemon ";;;28500;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+109;Lainnya;;"Jam alarm 1838 hello Kitty ";;;28500;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+110;Lainnya;;"Jam alarm 3184 biru + emas ";;;30000;60000;60000;0;Ya;0;Ya;Ya;0;;0;;60000;;;0;0
+111;Lainnya;;"Jam alarm mf241 astronot ";;;32000;65000;65000;0;Ya;0;Ya;Ya;0;;0;;65000;;;0;0
+112;Lainnya;;"Jam dinding 7186c warna";;;80000;100000;100000;0;Ya;0;Ya;Ya;0;;0;;100000;;;0;0
+113;Lainnya;;"Jam dinding kaligrafi ";;;49500;70000;70000;0;Ya;0;Ya;Ya;0;;0;;70000;;;0;0
+114;Lainnya;;"Jam dinding nigata 261 warna";;;45000;65000;65000;0;Ya;0;Ya;Ya;0;;0;;65000;;;0;0
+115;Lainnya;;"Jam dinding nigata 261 warna gold";;;45000;65000;65000;0;Ya;0;Ya;Ya;0;;0;;65000;;;0;0
+116;Lainnya;;"K angin Maspion 41k";;;347000;380000;380000;0;Ya;0;Ya;Ya;0;;0;;380000;;;0;0
+117;Lainnya;;"K angin Maspion 455W";;;441000;480000;480000;0;Ya;0;Ya;Ya;0;;0;;480000;;;0;0
+118;Lainnya;;"Kabel  NYA pian 1,5 50";;;91000;120000;120000;0;Ya;0;Ya;Ya;0;;0;;120000;;;0;0
+119;Lainnya;;"Kabel boc reida 10M";;;33500;65000;65000;0;Ya;0;Ya;Ya;0;;0;;65000;;;0;0
+120;Lainnya;;"Kabel hdmi jaring merah hitam 1,5";;;11000;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+121;Lainnya;;"Kabel NYM Paramount 2 x 2,5 50";;;237500;300000;300000;0;Ya;0;Ya;Ya;0;;0;;300000;;;0;0
+122;Lainnya;;"Kabel nym pian 2 x 1,5 50";;;236000;300000;300000;0;Ya;0;Ya;Ya;0;;0;;300000;;;0;0
+123;Lainnya;;"Kabel nym pian 2 x 2,5 100 yard";;;693000;800000;800000;0;Ya;0;Ya;Ya;0;;0;;800000;;;0;0
+124;Lainnya;;"Kabel nym pian 2x1,5 100Y";;;472000;550000;550000;0;Ya;0;Ya;Ya;0;;0;;550000;;;0;0
+125;Lainnya;;"Kapasitor kotak hy 2,5uf";;;5000;20000;20000;0;Ya;0;Ya;Ya;0;;0;;20000;;;0;0
+126;Lainnya;;"Kapasitor kotak max 1,5uf";;;3750;10000;10000;0;Ya;0;Ya;Ya;0;;0;;10000;;;0;0
+127;Lainnya;;"Kapasitor kotak rayden 2 uf";;;4500;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+128;Lainnya;;"Kiaps jepit yundai 297 40 watt";;;62500;75000;75000;0;Ya;0;Ya;Ya;0;;0;;75000;;;0;0
+129;Lainnya;;"Kiaps sekai 1808 ";;;394694;475000;475000;0;Ya;0;Ya;Ya;0;;0;;475000;;;0;0
+130;Lainnya;;"Kipas advance 1805";;;250000;300000;300000;0;Ya;0;Ya;Ya;0;;0;;300000;;;0;0
+131;Lainnya;;"Kipas advance tds 10";;;180000;200000;200000;0;Ya;0;Ya;Ya;0;;0;;200000;;;0;0
+132;Lainnya;;"Kipas advance tds 12";;;190000;220000;220000;0;Ya;0;Ya;Ya;0;;0;;220000;;;0;0
+133;Lainnya;;"Kipas angin cosmos 16sdb";;;227500;250000;250000;0;Ya;0;Ya;Ya;0;;0;;250000;;;0;0
+134;Lainnya;;"Kipas angin cosmos 16wfo";;;246500;285000;285000;0;Ya;0;Ya;Ya;0;;0;;285000;;;0;0
+135;Lainnya;;"Kipas angin maspion 174s";;;328000;360000;360000;0;Ya;0;Ya;Ya;0;;0;;360000;;;0;0
+136;Lainnya;;"Kipas angin maspion 2001rc";;;716500;800000;800000;0;Ya;0;Ya;Ya;0;;0;;800000;;;0;0
+137;Lainnya;;"Kipas angin maspion 2111rc";;;514000;575000;575000;0;Ya;0;Ya;Ya;0;;0;;575000;;;0;0
+138;Lainnya;;"Kipas angin maspion 307";;;249500;280000;280000;0;Ya;0;Ya;Ya;0;;0;;280000;;;0;0
+139;Lainnya;;"Kipas angin maspion 501";;;604000;700000;700000;0;Ya;0;Ya;Ya;0;;0;;700000;;;0;0
+140;Lainnya;;"Kipas angin myvo 3in1 18 inch besi";;;210000;250000;250000;0;Ya;0;Ya;Ya;0;;0;;250000;;;0;0
+141;Lainnya;;"Kipas cosmos 16XDC";;;206000;240000;240000;0;Ya;0;Ya;Ya;0;;0;;240000;;;0;0
+142;Lainnya;;"Kipas gantung yundai 45w";;;58500;80000;80000;0;Ya;0;Ya;Ya;0;;0;;80000;;;0;0
+143;Lainnya;;"Kipas gmc BM 318";;;227500;250000;250000;0;Ya;0;Ya;Ya;0;;0;;250000;;;0;0
+144;Lainnya;;"Kipas gmc BM518";;;227500;275000;275000;0;Ya;0;Ya;Ya;0;;0;;275000;;;0;0
+145;Lainnya;;"Kipas gmc BM520";;;232500;300000;300000;0;Ya;0;Ya;Ya;0;;0;;300000;;;0;0
+146;Lainnya;;"Kipas infico 12 fan & wall";;;160000;200000;200000;0;Ya;0;Ya;Ya;0;;0;;200000;;;0;0
+147;Lainnya;;"Kipas jepit jumbo kyzuku 40w";;;66000;85000;85000;0;Ya;0;Ya;Ya;0;;0;;85000;;;0;0
+148;Lainnya;;"Kipas jepit kyuzu besar 45w";;;62000;75000;75000;0;Ya;0;Ya;Ya;0;;0;;75000;;;0;0
+149;Lainnya;;"Kipas jepit kyzuku 39w";;;55000;75000;75000;0;Ya;0;Ya;Ya;0;;0;;75000;;;0;0
+150;Lainnya;;"Kipas jepit yundai 297A 40watt 8";;;62500;75000;75000;0;Ya;0;Ya;Ya;0;;0;;75000;;;0;0
+151;Lainnya;;"Kipas karakter bhin";;;58000;70000;70000;0;Ya;0;Ya;Ya;0;;0;;70000;;;0;0
+152;Lainnya;;"Kipas karakter hello kitty";;;57000;70000;70000;0;Ya;0;Ya;Ya;0;;0;;70000;;;0;0
+153;Lainnya;;"Kipas karakter kucing";;;60000;70000;70000;0;Ya;0;Ya;Ya;0;;0;;70000;;;0;0
+154;Lainnya;;"Kipas karakter kumbang";;;60000;70000;70000;0;Ya;0;Ya;Ya;0;;0;;70000;;;0;0
+155;Lainnya;;"Kipas karakter pony";;;65000;75000;75000;0;Ya;0;Ya;Ya;0;;0;;75000;;;0;0
+156;Lainnya;;"Kipas kingston 1212";;;118000;150000;150000;0;Ya;0;Ya;Ya;0;;0;;150000;;;0;0
+157;Lainnya;;"Kipas kingston 1218";;;170000;200000;200000;0;Ya;0;Ya;Ya;0;;0;;200000;;;0;0
+158;Lainnya;;"Kipas kingston ks 1608";;;133000;170000;170000;0;Ya;0;Ya;Ya;0;;0;;170000;;;0;0
+159;Lainnya;;"Kipas maspion 1204s";;;442500;500000;500000;0;Ya;0;Ya;Ya;0;;0;;500000;;;0;0
+160;Lainnya;;"Kipas maspion 167";;;354000;400000;400000;0;Ya;0;Ya;Ya;0;;0;;400000;;;0;0
+161;Lainnya;;"Kipas maspion 1817S";;;484000;550000;550000;0;Ya;0;Ya;Ya;0;;0;;550000;;;0;0
+162;Lainnya;;"Kipas maspion 451";;;535000;575000;575000;0;Ya;0;Ya;Ya;0;;0;;575000;;;0;0
+163;Lainnya;;"Kipas Maspion 507";;;655000;750000;750000;0;Ya;0;Ya;Ya;0;;0;;750000;;;0;0
+164;Lainnya;;"Kipas maspion F20";;;184000;220000;220000;0;Ya;0;Ya;Ya;0;;0;;220000;;;0;0
+165;Lainnya;;"Kipas Miyako 1606X";;;205000;240000;240000;0;Ya;0;Ya;Ya;0;;0;;240000;;;0;0
+166;Lainnya;;"Kipas miyako 1606x-pl";;;195000;230000;230000;0;Ya;0;Ya;Ya;0;;0;;230000;;;0;0
+167;Lainnya;;"Kipas miyako 1607";;;228000;280000;280000;0;Ya;0;Ya;Ya;0;;0;;280000;;;0;0
+168;Lainnya;;"Kipas miyako 1607PL";;;218000;240000;240000;0;Ya;0;Ya;Ya;0;;0;;240000;;;0;0
+169;Lainnya;;"Kipas miyako 1662";;;245000;280000;280000;0;Ya;0;Ya;Ya;0;;0;;280000;;;0;0
+170;Lainnya;;"Kipas Miyako 1662";;;245000;280000;280000;0;Ya;0;Ya;Ya;0;;0;;280000;;;0;0
+171;Lainnya;;"Kipas Miyako 1689RC";;;307500;340000;340000;0;Ya;0;Ya;Ya;0;;0;;340000;;;0;0
+172;Lainnya;;"Kipas miyako 18RC";;;470000;530000;530000;0;Ya;0;Ya;Ya;0;;0;;530000;;;0;0
+173;Lainnya;;"Kipas orbit Maspion ";;;471000;500000;500000;0;Ya;0;Ya;Ya;0;;0;;500000;;;0;0
+174;Lainnya;;"Kipas rinrei 18 3in1";;;210000;250000;250000;0;Ya;0;Ya;Ya;0;;0;;250000;;;0;0
+175;Lainnya;;"Kipas sekai 1060";;;246593;300000;300000;0;Ya;0;Ya;Ya;0;;0;;300000;;;0;0
+176;Lainnya;;"Kipas sekai 1210";;;312781;350000;350000;0;Ya;0;Ya;Ya;0;;0;;350000;;;0;0
+177;Lainnya;;"Kipas sekai 1627";;;255735;300000;300000;0;Ya;0;Ya;Ya;0;;0;;300000;;;0;0
+178;Lainnya;;"Kipas sekai 1628RC";;;314122;350000;350000;0;Ya;0;Ya;Ya;0;;0;;350000;;;0;0
+179;Lainnya;;"Kipas sekai 1851 3in1";;;429190;500000;500000;0;Ya;0;Ya;Ya;0;;0;;500000;;;0;0
+180;Lainnya;;"Kipas sekai 2676M";;;3442420;3700000;3700000;0;Ya;0;Ya;Ya;0;;0;;3700000;;;0;0
+181;Lainnya;;"Kipas sekai 950";;;193203;250000;250000;0;Ya;0;Ya;Ya;0;;0;;250000;;;0;0
+182;Lainnya;;"Kipas sekai ceiling5683";;;376288;450000;450000;0;Ya;0;Ya;Ya;0;;0;;450000;;;0;0
+183;Lainnya;;"Kipas sekai orbit 1651";;;410906;500000;500000;0;Ya;0;Ya;Ya;0;;0;;500000;;;0;0
+184;Lainnya;;"Kipas vitara";;;130000;150000;150000;0;Ya;0;Ya;Ya;0;;0;;150000;;;0;0
+185;Lainnya;;"Knob kompor miyako";;;2000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+186;Lainnya;;"Knob kompor rinnai abd 522&602";;;2250;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+187;Lainnya;;"Knob m c Polytron tosca";;;6000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+188;Lainnya;;"Knob m c universal ";;;3000;10000;10000;0;Ya;0;Ya;Ya;0;;0;;10000;;;0;0
+189;Lainnya;;"Knob mesin cuci Sharp ";;;3000;10000;10000;0;Ya;0;Ya;Ya;0;;0;;10000;;;0;0
+190;Lainnya;;"Knob rinnai tl289";;;3000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+191;Lainnya;;"Kompor gmc 1 tungku";;;115000;135000;135000;0;Ya;0;Ya;Ya;0;;0;;135000;;;0;0
+192;Lainnya;;"Kompor gmc 2 tungku";;;195000;250000;250000;0;Ya;0;Ya;Ya;0;;0;;250000;;;0;0
+193;Lainnya;;"Kompor HC 1 tungku";;;90000;120000;120000;0;Ya;0;Ya;Ya;0;;0;;120000;;;0;0
+194;Lainnya;;"Kompor miyako 101c";;;152000;200000;200000;0;Ya;0;Ya;Ya;0;;0;;200000;;;0;0
+195;Lainnya;;"Kompor panggangan sosis matsunichi 3T";;;655000;750000;750000;0;Ya;0;Ya;Ya;0;;0;;750000;;;0;0
+196;Lainnya;;"Kompor portabel camping gsf3309";;;60000;80000;80000;0;Ya;0;Ya;Ya;0;;0;;80000;;;0;0
+197;Lainnya;;"Kompor portabel myvo";;;110000;125000;125000;0;Ya;0;Ya;Ya;0;;0;;125000;;;0;0
+198;Lainnya;;"Kompor rinnai 289RI";;;527500;575000;575000;0;Ya;0;Ya;Ya;0;;0;;575000;;;0;0
+199;Lainnya;;"Kompor rinnai 289RI";;;527500;600000;600000;0;Ya;0;Ya;Ya;0;;0;;600000;;;0;0
+200;Lainnya;;"Kompor rinnai 302s";;;293000;330000;330000;0;Ya;0;Ya;Ya;0;;0;;330000;;;0;0
+201;Lainnya;;"Kompor rinnai 302S";;;174500;200000;200000;0;Ya;0;Ya;Ya;0;;0;;200000;;;0;0
+202;Lainnya;;"Kompor rinnai 511e";;;230000;250000;250000;0;Ya;0;Ya;Ya;0;;0;;250000;;;0;0
+203;Lainnya;;"Kompor rinnai 522A";;;407000;450000;450000;0;Ya;0;Ya;Ya;0;;0;;450000;;;0;0
+204;Lainnya;;"Kompor rinnai 522C";;;347000;380000;380000;0;Ya;0;Ya;Ya;0;;0;;380000;;;0;0
+205;Lainnya;;"Kompor rinnai 522c & ce";;;347000;370000;370000;0;Ya;0;Ya;Ya;0;;0;;370000;;;0;0
+206;Lainnya;;"Kompor rinnai 522e";;;377000;400000;400000;0;Ya;0;Ya;Ya;0;;0;;400000;;;0;0
+207;Lainnya;;"Kompor rinnai 522E";;;377000;400000;400000;0;Ya;0;Ya;Ya;0;;0;;400000;;;0;0
+208;Lainnya;;"Kompor rinnai 522s";;;302000;335000;335000;0;Ya;0;Ya;Ya;0;;0;;335000;;;0;0
+209;Lainnya;;"Kompor rinnai 522ss";;;335000;380000;380000;0;Ya;0;Ya;Ya;0;;0;;380000;;;0;0
+210;Lainnya;;"Kompor rinnai 602 bgx";;;507000;550000;550000;0;Ya;0;Ya;Ya;0;;0;;550000;;;0;0
+211;Lainnya;;"Kompor rinnai 602AG";;;469500;500000;500000;0;Ya;0;Ya;Ya;0;;0;;500000;;;0;0
+212;Lainnya;;"Kompor rinnai 602AG";;;469500;500000;500000;0;Ya;0;Ya;Ya;0;;0;;500000;;;0;0
+213;Lainnya;;"Kompor rinnai 712af";;;562000;600000;600000;0;Ya;0;Ya;Ya;0;;0;;600000;;;0;0
+214;Lainnya;;"Kompor rinnai 712GA";;;815000;875000;875000;0;Ya;0;Ya;Ya;0;;0;;875000;;;0;0
+215;Lainnya;;"Kompor rinnai 712N GB";;;1860000;2000000;2000000;0;Ya;0;Ya;Ya;0;;0;;2000000;;;0;0
+216;Lainnya;;"Kompor rinnai 712TG";;;622000;675000;675000;0;Ya;0;Ya;Ya;0;;0;;675000;;;0;0
+217;Lainnya;;"Kompor sosis omicko 2T";;;520000;650000;650000;0;Ya;0;Ya;Ya;0;;0;;650000;;;0;0
+218;Lainnya;;"Kulkas aqua 185mds";;;1680000;1800000;1800000;0;Ya;2;Ya;Ya;0;;0;;1800000;;;0;2
+219;Lainnya;;"Kulkas aqua 185msg";;;1690000;1825000;1825000;0;Ya;1;Ya;Ya;0;;0;;1825000;;;0;2
+220;Lainnya;;"Kulkas changhong50";;;1170000;1300000;1300000;0;Ya;0;Ya;Ya;0;;0;;1300000;;;0;0
+221;Lainnya;;"Kulkas gea 50MG";;;1240000;1350000;1350000;0;Ya;0;Ya;Ya;0;;0;;1350000;;;0;0
+222;Lainnya;;"Kulkas LG 222SQIB";;;3500000;3650000;3650000;0;Ya;0;Ya;Ya;0;;0;;3650000;;;0;0
+223;Lainnya;;"Kulkas LG B202SQIB";;;3210000;3350000;3350000;0;Ya;0;Ya;Ya;0;;0;;3350000;;;0;0
+224;Lainnya;;"Kulkas maspion 168le";;;1510000;1600000;1600000;0;Ya;0;Ya;Ya;0;;0;;1600000;;;0;0
+225;Lainnya;;"Kulkas panasonic 200";;;3540000;3650000;3650000;0;Ya;0;Ya;Ya;0;;0;;3650000;;;0;0
+226;Lainnya;;"Kulkas panasonic AF171-R MERAH";;;2135000;2250000;2250000;0;Ya;0;Ya;Ya;0;;0;;2250000;;;0;0
+227;Lainnya;;"Kulkas panasonic AF171S-H ABU";;;2120000;2200000;2200000;0;Ya;0;Ya;Ya;0;;0;;2200000;;;0;0
+228;Lainnya;;"Kulkas panasonic AF171S-PK HITAM";;;2135000;2250000;2250000;0;Ya;0;Ya;Ya;0;;0;;2250000;;;0;0
+229;Lainnya;;"Kulkas panasonic AF191S-H ABU";;;2240000;2350000;2350000;0;Ya;0;Ya;Ya;0;;0;;2350000;;;0;0
+230;Lainnya;;"Kulkas panasonic AF191S-PK HITAM";;;2260000;2400000;2400000;0;Ya;0;Ya;Ya;0;;0;;2400000;;;0;0
+231;Lainnya;;"Kulkas Polytron 157LB";;;1620000;1700000;1700000;0;Ya;0;Ya;Ya;0;;0;;1700000;;;0;0
+232;Lainnya;;"Kulkas Polytron 159 B/R";;;1610000;1700000;1700000;0;Ya;0;Ya;Ya;0;;0;;1700000;;;0;0
+233;Lainnya;;"Kulkas Polytron 15crx";;;1625000;1700000;1700000;0;Ya;0;Ya;Ya;0;;0;;1700000;;;0;0
+234;Lainnya;;"Kulkas Polytron 15crx";;;1625000;1750000;1750000;0;Ya;0;Ya;Ya;0;;0;;1750000;;;0;0
+235;Lainnya;;"Kulkas Polytron 16dms";;;1730000;1850000;1850000;0;Ya;0;Ya;Ya;0;;0;;1850000;;;0;0
+236;Lainnya;;"Kulkas Polytron 16drd";;;1740000;1900000;1900000;0;Ya;0;Ya;Ya;0;;0;;1900000;;;0;0
+237;Lainnya;;"Kulkas Polytron 175R";;;1710000;1800000;1800000;0;Ya;0;Ya;Ya;0;;0;;1800000;;;0;0
+238;Lainnya;;"Kulkas Polytron 186R";;;1850000;1950000;1950000;0;Ya;0;Ya;Ya;0;;0;;1950000;;;0;0
+239;Lainnya;;"Kulkas Polytron 189B";;;1855000;1950000;1950000;0;Ya;0;Ya;Ya;0;;0;;1950000;;;0;0
+240;Lainnya;;"Kulkas Polytron 18DRX";;;1950000;2050000;2050000;0;Ya;0;Ya;Ya;0;;0;;2050000;;;0;0
+241;Lainnya;;"Kulkas Polytron 18js genggang";;;1970000;2100000;2100000;0;Ya;0;Ya;Ya;0;;0;;2100000;;;0;0
+242;Lainnya;;"Kulkas Polytron 18MNX";;;1975000;2100000;2100000;0;Ya;0;Ya;Ya;0;;0;;2100000;;;0;0
+243;Lainnya;;"Kulkas Polytron 18MOB";;;1985000;2100000;2100000;0;Ya;0;Ya;Ya;0;;0;;2100000;;;0;0
+244;Lainnya;;"Kulkas Polytron 18MOW";;;1985000;2100000;2100000;0;Ya;0;Ya;Ya;0;;0;;2100000;;;0;0
+245;Lainnya;;"Kulkas Polytron 18MTR";;;1985000;2100000;2100000;0;Ya;0;Ya;Ya;0;;0;;2100000;;;0;0
+246;Lainnya;;"Kulkas Polytron 190S";;;1950000;2050000;2050000;0;Ya;0;Ya;Ya;0;;0;;2050000;;;0;0
+247;Lainnya;;"Kulkas Polytron 23MOB";;;2990000;3150000;3150000;0;Ya;0;Ya;Ya;0;;0;;3150000;;;0;0
+248;Lainnya;;"Kulkas Polytron 25MOB";;;3135000;3300000;3300000;0;Ya;0;Ya;Ya;0;;0;;3300000;;;0;0
+249;Lainnya;;"Kulkas Polytron 51R";;;1365000;1450000;1450000;0;Ya;0;Ya;Ya;0;;0;;1450000;;;0;0
+250;Lainnya;;"Kulkas Sharp 162 HS";;;1610000;1680000;1680000;0;Ya;0;Ya;Ya;0;;0;;1680000;;;0;0
+251;Lainnya;;"Kulkas sharp 162 SH/VB/SB/SP";;;1595000;1650000;1650000;0;Ya;0;Ya;Ya;0;;0;;1650000;;;0;0
+252;Lainnya;;"Kulkas Sharp 162AP";;;1575000;1630000;1630000;0;Ya;0;Ya;Ya;0;;0;;1630000;;;0;0
+253;Lainnya;;"Kulkas Sharp 165MG/GR";;;1620000;1700000;1700000;0;Ya;0;Ya;Ya;0;;0;;1700000;;;0;0
+254;Lainnya;;"Kulkas Sharp 167MG/DP,DB";;;1620000;1700000;1700000;0;Ya;0;Ya;Ya;0;;0;;1700000;;;0;0
+255;Lainnya;;"Kulkas sharp 192 SB/VB/SH/VR/SP";;;1915000;2000000;2000000;0;Ya;0;Ya;Ya;0;;0;;2000000;;;0;0
+256;Lainnya;;"Kulkas Sharp 236MN HS";;;2690000;2850000;2850000;0;Ya;0;Ya;Ya;0;;0;;2850000;;;0;0
+257;Lainnya;;"Kulkas Sharp 316MG GB/GR";;;3270000;3400000;3400000;0;Ya;0;Ya;Ya;0;;0;;3400000;;;0;0
+258;Lainnya;;"Kulkas Sharp 316MN HS";;;3190000;3300000;3300000;0;Ya;0;Ya;Ya;0;;0;;3300000;;;0;0
+259;Lainnya;;"Kulkas Sharp 326XG MS CP";;;3875000;4000000;4000000;0;Ya;0;Ya;Ya;0;;0;;4000000;;;0;0
+260;Lainnya;;"Kyowa stan fan 1608A";;;165000;180000;180000;0;Ya;0;Ya;Ya;0;;0;;180000;;;0;0
+261;Lainnya;;"Lampu emer eco 10w";;;90000;120000;120000;0;Ya;0;Ya;Ya;0;;0;;120000;;;0;0
+262;Lainnya;;"Lampu emer eco 3w+2";;;40000;55000;55000;0;Ya;0;Ya;Ya;0;;0;;55000;;;0;0
+263;Lainnya;;"Lampu emer eco 3w+2";;;50000;70000;70000;0;Ya;0;Ya;Ya;0;;0;;70000;;;0;0
+264;Lainnya;;"Lampu emer eco 4w";;;45000;60000;60000;0;Ya;0;Ya;Ya;0;;0;;60000;;;0;0
+265;Lainnya;;"Lampu emer eco 8 w";;;60000;80000;80000;0;Ya;0;Ya;Ya;0;;0;;80000;;;0;0
+266;Lainnya;;"Lampu tidur cosco 229";;;7750;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+267;Lainnya;;"Lampu tidur hello Kitty KZ 128";;;10500;17000;17000;0;Ya;0;Ya;Ya;0;;0;;17000;;;0;0
+268;Lainnya;;"Lampu tidur led bunga KZ 122";;;9300;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+269;Lainnya;;"Lampu tidur sentuh aoki YD02";;;18500;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+270;Lainnya;;"LG 43UR7500PSC";;;3620000;3750000;3750000;0;Ya;0;Ya;Ya;0;;0;;3750000;;;0;0
+271;Lainnya;;"M cuci LG p1400rt/rtm";;;3130000;3200000;3200000;0;Ya;0;Ya;Ya;0;;0;;3200000;;;0;0
+272;Lainnya;;"M cuci LG p16000rtb";;;3460000;3550000;3550000;0;Ya;0;Ya;Ya;0;;0;;3550000;;;0;0
+273;Lainnya;;"M cuci LG p7000n";;;2210000;2300000;2300000;0;Ya;0;Ya;Ya;0;;0;;2300000;;;0;0
+274;Lainnya;;"M cuci LG p700nonp";;;1540000;1950000;1950000;0;Ya;0;Ya;Ya;0;;0;;1950000;;;0;0
+275;Lainnya;;"M cuci LG p800nonp";;;1710000;2000000;2000000;0;Ya;0;Ya;Ya;0;;0;;2000000;;;0;0
+276;Lainnya;;"M cuci LG p9050r";;;2470000;2600000;2600000;0;Ya;0;Ya;Ya;0;;0;;2600000;;;0;0
+277;Lainnya;;M.C.Cosmos6368;;;342500;380000;380000;0;Ya;0;Ya;Ya;0;;0;;380000;;;0;0
+278;Lainnya;;"Magic com miyako 508sbc";;;236000;270000;270000;0;Ya;0;Ya;Ya;0;;0;;270000;;;0;0
+279;Lainnya;;"Magic com Miyako 559sbc";;;252000;300000;300000;0;Ya;0;Ya;Ya;0;;0;;300000;;;0;0
+280;Lainnya;;"Magic com miyako 609";;;193000;220000;220000;0;Ya;0;Ya;Ya;0;;0;;220000;;;0;0
+281;Lainnya;;"Magic com miyako 838";;;278500;330000;330000;0;Ya;0;Ya;Ya;0;;0;;330000;;;0;0
+282;Lainnya;;"Magic com miyako mcm612";;;212000;240000;240000;0;Ya;0;Ya;Ya;0;;0;;240000;;;0;0
+283;Lainnya;;"Magic com young ma 7073";;;655000;700000;700000;0;Ya;0;Ya;Ya;0;;0;;700000;;;0;0
+284;Lainnya;;"Mastap desk fan 12";;;128250;150000;150000;0;Ya;0;Ya;Ya;0;;0;;150000;;;0;0
+285;Lainnya;;"Mastap wall fan 16 m-1688";;;150000;175000;175000;0;Ya;0;Ya;Ya;0;;0;;175000;;;0;0
+286;Lainnya;;"Mc advance wireless 206";;;190000;250000;250000;0;Ya;0;Ya;Ya;0;;0;;250000;;;0;0
+287;Lainnya;;"MCB MG biru 4A";;;13500;20000;20000;0;Ya;0;Ya;Ya;0;;0;;20000;;;0;0
+288;Lainnya;;"MCB MG biru 6A";;;15500;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+289;Lainnya;;"Mcb visero 4A";;;8850;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+290;Lainnya;;"Mesin cuci LG 1000RT";;;2560000;2700000;2700000;0;Ya;0;Ya;Ya;0;;0;;2700000;;;0;0
+291;Lainnya;;"Mesin cuci LG 1200RT";;;3100000;3200000;3200000;0;Ya;0;Ya;Ya;0;;0;;3200000;;;0;0
+292;Lainnya;;"Mesin cuci LG 2108NT1W";;;2390000;2400000;2400000;0;Ya;0;Ya;Ya;0;;0;;2400000;;;0;0
+293;Lainnya;;"Mesin cuci LG 2109NT1G";;;2590000;2600000;2600000;0;Ya;0;Ya;Ya;0;;0;;2600000;;;0;0
+294;Lainnya;;"Mesin cuci maspion 1291";;;1495000;1700000;1700000;0;Ya;0;Ya;Ya;0;;0;;1700000;;;0;0
+295;Lainnya;;"Mesin cuci maspion 9972";;;1210000;1350000;1350000;0;Ya;3;Ya;Ya;0;;0;;1350000;;;0;0
+296;Lainnya;;"Mesin cuci panasonic 125FCV1V";;;2825000;2900000;2900000;0;Ya;0;Ya;Ya;0;;0;;2900000;;;0;0
+297;Lainnya;;"Mesin cuci panasonic 76BBZ2H LAMA";;;1600000;1700000;1700000;0;Ya;0;Ya;Ya;0;;0;;1700000;;;0;0
+298;Lainnya;;"mesin cuci panasonic 86BBZ2D BARU";;;1835000;1910000;1910000;0;Ya;0;Ya;Ya;0;;0;;1910000;;;0;0
+299;Lainnya;;"Mesin cuci panasonic 86BBZ2H lama";;;1830000;1900000;1900000;0;Ya;0;Ya;Ya;0;;0;;1900000;;;0;0
+300;Lainnya;;"Mesin cuci panasonic 96BBZ2D BARU";;;1965000;2075000;2075000;0;Ya;0;Ya;Ya;0;;0;;2075000;;;0;0
+301;Lainnya;;"Mesin cuci panasonic 96BBZ2H LAMA";;;1960000;2050000;2050000;0;Ya;0;Ya;Ya;0;;0;;2050000;;;0;0
+302;Lainnya;;"Mesin cuci Polytron 1403X";;;2285000;2500000;2500000;0;Ya;0;Ya;Ya;0;;0;;2500000;;;0;0
+303;Lainnya;;"Mesin cuci Polytron 7072N";;;1330000;1400000;1400000;0;Ya;0;Ya;Ya;0;;0;;1400000;;;0;0
+304;Lainnya;;"Mesin cuci Polytron 7073B(biru)";;;1300000;1400000;1400000;0;Ya;0;Ya;Ya;0;;0;;1400000;;;0;0
+305;Lainnya;;"Mesin cuci Polytron 7076G(hijau)";;;1320000;1400000;1400000;0;Ya;0;Ya;Ya;0;;0;;1400000;;;0;0
+306;Lainnya;;"Mesin cuci Polytron 7076Y(abu)";;;1320000;1400000;1400000;0;Ya;0;Ya;Ya;0;;0;;1400000;;;0;0
+307;Lainnya;;"Mesin cuci Polytron 8072N";;;1425000;1500000;1500000;0;Ya;0;Ya;Ya;0;;0;;1500000;;;0;0
+308;Lainnya;;"Mesin cuci Polytron 8076G(hijau)";;;1415000;1500000;1500000;0;Ya;0;Ya;Ya;0;;0;;1500000;;;0;0
+309;Lainnya;;"Mesin cuci Polytron 8076Y";;;1415000;1500000;1500000;0;Ya;0;Ya;Ya;0;;0;;1500000;;;0;0
+310;Lainnya;;"Mesin cuci Polytron 9076Y";;;1560000;1700000;1700000;0;Ya;0;Ya;Ya;0;;0;;1700000;;;0;0
+311;Lainnya;;"Mesin cuci Samsung 75H";;;2000000;2100000;2100000;0;Ya;0;Ya;Ya;0;;0;;2100000;;;0;0
+312;Lainnya;;"Mesin cuci Samsung 85H";;;2100000;2200000;2200000;0;Ya;0;Ya;Ya;0;;0;;2200000;;;0;0
+313;Lainnya;;"Mesin cuci Samsung 95H";;;2190000;2300000;2300000;0;Ya;0;Ya;Ya;0;;0;;2300000;;;0;0
+314;Lainnya;;"Mesin cuci Sharp 65NT";;;1350000;1400000;1400000;0;Ya;0;Ya;Ya;0;;0;;1400000;;;0;0
+315;Lainnya;;"Mesin cuci Sharp 70mw";;;1305000;1375000;1375000;0;Ya;0;Ya;Ya;0;;0;;1375000;;;0;0
+316;Lainnya;;"Mesin cuci Sharp 70MW/BL,LC,PK";;;1305000;1375000;1375000;0;Ya;0;Ya;Ya;0;;0;;1375000;;;0;0
+317;Lainnya;;"Mesin cuci Sharp 75NT";;;1370000;1450000;1450000;0;Ya;0;Ya;Ya;0;;0;;1450000;;;0;0
+318;Lainnya;;"Mic kabel bosstron bs 200&300";;;35000;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+319;Lainnya;;"Mic kabel sony warna es 99";;;55000;80000;80000;0;Ya;0;Ya;Ya;0;;0;;80000;;;0;0
+320;Lainnya;;"Mic wireless advance 102";;;120000;150000;150000;0;Ya;0;Ya;Ya;0;;0;;150000;;;0;0
+321;Lainnya;;"Mic wireless advance 103";;;139000;200000;200000;0;Ya;0;Ya;Ya;0;;0;;200000;;;0;0
+322;Lainnya;;"Mic wireless caiwa cw 1uhf";;;100000;125000;125000;0;Ya;0;Ya;Ya;0;;0;;125000;;;0;0
+323;Lainnya;;"Microphone sony sn 909";;;60000;80000;80000;0;Ya;0;Ya;Ya;0;;0;;80000;;;0;0
+324;Lainnya;;"Mikotek lampu belajar";;;60000;80000;80000;0;Ya;0;Ya;Ya;0;;0;;80000;;;0;0
+325;Lainnya;;"Mitochiba Chopper ch200";;;698000;800000;800000;0;Ya;0;Ya;Ya;0;;0;;800000;;;0;0
+326;Lainnya;;"Morgen ob stop arde 2LB 7102";;;9000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+327;Lainnya;;"Mounting blender Miyako putih";;;26000;45000;45000;0;Ya;0;Ya;Ya;0;;0;;45000;;;0;0
+328;Lainnya;;"Mounting blender panasonic dz08t";;;47500;70000;70000;0;Ya;0;Ya;Ya;0;;0;;70000;;;0;0
+329;Lainnya;;"Mounting blender panasonic mx101";;;47500;70000;70000;0;Ya;0;Ya;Ya;0;;0;;70000;;;0;0
+330;Lainnya;;"Mounting+gelas bumbu kering Philips ";;;140000;175000;175000;0;Ya;0;Ya;Ya;0;;0;;175000;;;0;0
+331;Lainnya;;"Mug listrik 12 fleco";;;37000;55000;55000;0;Ya;0;Ya;Ya;0;;0;;55000;;;0;0
+332;Lainnya;;"Mug listrik 13 fleco";;;43500;65000;65000;0;Ya;0;Ya;Ya;0;;0;;65000;;;0;0
+333;Lainnya;;"Mug listrik 14 fleco";;;48500;75000;75000;0;Ya;0;Ya;Ya;0;;0;;75000;;;0;0
+334;Lainnya;;"Multi tester digital visero";;;30500;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+335;Lainnya;;"Okaci mcb 4A";;;8500;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+336;Lainnya;;"Oven mito fantasy2 888f2";;;1318000;1500000;1500000;0;Ya;0;Ya;Ya;0;;0;;1500000;;;0;0
+337;Lainnya;;"Overload 1/4";;;10000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+338;Lainnya;;"Overload 1/5";;;10000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+339;Lainnya;;"Overload 1/6";;;10000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+340;Lainnya;;"Overload 1/8";;;10000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+341;Lainnya;;"Pas 8e10";;;865000;1000000;1000000;0;Ya;2;Ya;Ya;0;;0;;1000000;;;0;0
+342;Lainnya;;Paspro10f6;;;1485000;1700000;1700000;0;Ya;2;Ya;Ya;0;;0;;1700000;;;0;2
+343;Lainnya;;"Pipa AC ";;;154500;160000;160000;0;Ya;0;Ya;Ya;0;;0;;160000;;;0;0
+344;Lainnya;;"Pipa pembuangan mc 2M";;;15000;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+345;Lainnya;;"Pius LG baru";;;23000;35000;35000;0;Ya;0;Ya;Ya;0;;0;;35000;;;0;0
+346;Lainnya;;"Pius LG lama";;;22000;35000;35000;0;Ya;0;Ya;Ya;0;;0;;35000;;;0;0
+347;Lainnya;;"Pius panasonic ";;;14000;30000;30000;0;Ya;0;Ya;Ya;0;;0;;30000;;;0;0
+348;Lainnya;;"Pius Samsung ";;;23000;35000;35000;0;Ya;0;Ya;Ya;0;;0;;35000;;;0;0
+349;Lainnya;;"Pius Toshiba ";;;23000;35000;35000;0;Ya;0;Ya;Ya;0;;0;;35000;;;0;0
+350;Lainnya;;"Pma Polytron 9320";;;585000;650000;650000;0;Ya;0;Ya;Ya;0;;0;;650000;;;0;0
+351;Lainnya;;"Pma Polytron 9321";;;615000;700000;700000;0;Ya;0;Ya;Ya;0;;0;;700000;;;0;0
+352;Lainnya;;"Pma Polytron 9523";;;835000;950000;950000;0;Ya;0;Ya;Ya;0;;0;;950000;;;0;0
+353;Lainnya;;"Pma Polytron 9525";;;845000;950000;950000;0;Ya;0;Ya;Ya;0;;0;;950000;;;0;0
+354;Lainnya;;"Polytron pas 10DF22";;;2715000;2900000;2900000;0;Ya;0;Ya;Ya;0;;0;;2900000;;;0;0
+355;Lainnya;;"Polytron pas 8E20R B";;;1510000;1650000;1650000;0;Ya;0;Ya;Ya;0;;0;;1650000;;;0;0
+356;Lainnya;;"Polytron pas 8EF28";;;1730000;1800000;1800000;0;Ya;0;Ya;Ya;0;;0;;1800000;;;0;0
+357;Lainnya;;"Polytron Pas pro 12F6";;;1660000;1800000;1800000;0;Ya;0;Ya;Ya;0;;0;;1800000;;;0;0
+358;Lainnya;;"Polytron pas pro15F5";;;2430000;2700000;2700000;0;Ya;0;Ya;Ya;0;;0;;2700000;;;0;0
+359;Lainnya;;"Polytron pas8FF28";;;1775000;1850000;1850000;0;Ya;0;Ya;Ya;0;;0;;1850000;;;0;0
+360;Lainnya;;"Pompa galon muxindo";;;24000;40000;40000;0;Ya;0;Ya;Ya;0;;0;;40000;;;0;0
+361;Lainnya;;"Power adavtor 1 a 12v visero";;;14000;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+362;Lainnya;;"Profan celling fan 56 75w hitam";;;215000;275000;275000;0;Ya;0;Ya;Ya;0;;0;;275000;;;0;0
+363;Lainnya;;"Profan celling fan 56 75w putih";;;205000;250000;250000;0;Ya;0;Ya;Ya;0;;0;;250000;;;0;0
+364;Lainnya;;"Radio jinlong jl4250";;;71000;100000;100000;0;Ya;0;Ya;Ya;0;;0;;100000;;;0;0
+365;Lainnya;;"Raket nyamuk aoki ak879";;;36500;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+366;Lainnya;;"Raket nyamuk aoki ak883 new";;;41500;60000;60000;0;Ya;0;Ya;Ya;0;;0;;60000;;;0;0
+367;Lainnya;;"RCA valescom";;;3900;10000;10000;0;Ya;0;Ya;Ya;0;;0;;10000;;;0;0
+368;Lainnya;;"Reg destec u12rm";;;100500;150000;150000;0;Ya;0;Ya;Ya;0;;0;;150000;;;0;0
+369;Lainnya;;"Reg destec UR12RM";;;100500;130000;130000;0;Ya;0;Ya;Ya;0;;0;;130000;;;0;0
+370;Lainnya;;"Reg nis kepala ";;;67500;80000;80000;0;Ya;0;Ya;Ya;0;;0;;80000;;;0;0
+371;Lainnya;;"Reg starcam HP meter";;;121500;170000;170000;0;Ya;0;Ya;Ya;0;;0;;170000;;;0;0
+372;Lainnya;;"Reg starcam t12rm";;;105550;150000;150000;0;Ya;0;Ya;Ya;0;;0;;150000;;;0;0
+373;Lainnya;;"Reg wingas w900mtr+selang";;;144500;200000;200000;0;Ya;0;Ya;Ya;0;;0;;200000;;;0;0
+374;Lainnya;;"Relay 1 pin kiri";;;10000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+375;Lainnya;;"Relay 2 pin kanan";;;10000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+376;Lainnya;;"Relay 2 pin kiri kanan";;;10000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+377;Lainnya;;"Relay 3 pin 1 kiri 2 kanan";;;10000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+378;Lainnya;;"Relay 3 pin 2 kiri 1 kanan";;;10000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+379;Lainnya;;"Relay 4 pin";;;10000;15000;15000;0;Ya;0;Ya;Ya;0;;0;;15000;;;0;0
+380;Lainnya;;"Remote k vision multi";;;10000;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+381;Lainnya;;"Remote LG sat";;;10000;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+382;Lainnya;;"Remote smart tv LG 4101L ";;;25000;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+383;Lainnya;;"Remote smart tv multi 4100M";;;19000;40000;40000;0;Ya;0;Ya;Ya;0;;0;;40000;;;0;0
+384;Lainnya;;"Remote smart tv Samsung 4102s";;;19000;40000;40000;0;Ya;0;Ya;Ya;0;;0;;40000;;;0;0
+385;Lainnya;;"Remote smart tv Sharp 4106s";;;19000;40000;40000;0;Ya;0;Ya;Ya;0;;0;;40000;;;0;0
+386;Lainnya;;"Rice cooker cosmos 1001";;;206000;230000;230000;0;Ya;0;Ya;Ya;0;;0;;230000;;;0;0
+387;Lainnya;;"Rice cooker cosmos 5508";;;316000;350000;350000;0;Ya;0;Ya;Ya;0;;0;;350000;;;0;0
+388;Lainnya;;"Rice cooker cosmos 6031";;;347000;380000;380000;0;Ya;0;Ya;Ya;0;;0;;380000;;;0;0
+389;Lainnya;;"Rice cooker cosmos 9308";;;383000;420000;420000;0;Ya;0;Ya;Ya;0;;0;;420000;;;0;0
+390;Lainnya;;"Rice cooker cosmos 9368";;;385000;430000;430000;0;Ya;0;Ya;Ya;0;;0;;430000;;;0;0
+391;Lainnya;;"Rice cooker Philips 3138/32,33,34";;;741000;800000;800000;0;Ya;0;Ya;Ya;0;;0;;800000;;;0;0
+392;Lainnya;;"Rinrei desk fan 12";;;128500;150000;150000;0;Ya;0;Ya;Ya;0;;0;;150000;;;0;0
+393;Lainnya;;"Salon gmc 897U";;;1114000;1250000;1250000;0;Ya;0;Ya;Ya;0;;0;;1250000;;;0;0
+394;Lainnya;;"Salon gmc 899Q";;;906000;1000000;1000000;0;Ya;0;Ya;Ya;0;;0;;1000000;;;0;0
+395;Lainnya;;"Salon Polytron pas 8CF28";;;2165000;2300000;2300000;0;Ya;0;Ya;Ya;0;;0;;2300000;;;0;0
+396;Lainnya;;"Salon Polytron pas 8E10";;;870000;950000;950000;0;Ya;0;Ya;Ya;0;;0;;950000;;;0;0
+397;Lainnya;;"Salon Polytron pas 8E12";;;890000;1000000;1000000;0;Ya;0;Ya;Ya;0;;0;;1000000;;;0;0
+398;Lainnya;;"Salon Polytron pas 8E12";;;895000;1000000;1000000;0;Ya;0;Ya;Ya;0;;0;;1000000;;;0;0
+399;Lainnya;;"Salon Polytron pas 8E20";;;1495000;1700000;1700000;0;Ya;0;Ya;Ya;0;;0;;1700000;;;0;0
+400;Lainnya;;"Salon Polytron pas 8EF22";;;1600000;1800000;1800000;0;Ya;0;Ya;Ya;0;;0;;1800000;;;0;0
+401;Lainnya;;"Samsung WA80H4000SW";;;2410000;2750000;2750000;0;Ya;0;Ya;Ya;0;;0;;2750000;;;0;0
+402;Lainnya;;"Selang miyako";;;68000;90000;90000;0;Ya;0;Ya;Ya;0;;0;;90000;;;0;0
+403;Lainnya;;"Senter kepala aoki 3685 zoomputih";;;77500;100000;100000;0;Ya;0;Ya;Ya;0;;0;;100000;;;0;0
+404;Lainnya;;"Senter kepala eco 3w ehl 2200";;;12500;20000;20000;0;Ya;0;Ya;Ya;0;;0;;20000;;;0;0
+405;Lainnya;;"Senter kepala eco 3w ehl-2203";;;15000;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+406;Lainnya;;"Senter kepala visero zoom 50w";;;59000;85000;85000;0;Ya;0;Ya;Ya;0;;0;;85000;;;0;0
+407;Lainnya;;"Senter tangan eco 3 watt";;;45000;60000;60000;0;Ya;0;Ya;Ya;0;;0;;60000;;;0;0
+408;Lainnya;;"Serutan es GSF  G4190 2 mata";;;420000;550000;550000;0;Ya;0;Ya;Ya;0;;0;;550000;;;0;0
+409;Lainnya;;"Showcase Polytron 180";;;3275000;3400000;3400000;0;Ya;1;Ya;Ya;0;;0;;3400000;;;0;1
+410;Lainnya;;"Showcase Polytron 187";;;3365000;3500000;3500000;0;Ya;2;Ya;Ya;0;;0;;3500000;;;0;2
+411;Lainnya;;"Showcase Polytron 237";;;3685000;3900000;3900000;0;Ya;0;Ya;Ya;0;;0;;3900000;;;0;0
+412;Lainnya;;"Shower kran + klam";;;4000;10000;10000;0;Ya;0;Ya;Ya;0;;0;;10000;;;0;0
+413;Lainnya;;"Sogo orbit 1602";;;245000;280000;280000;0;Ya;0;Ya;Ya;0;;0;;280000;;;0;0
+414;Lainnya;;"Speaker advance k 1512";;;1695000;1900000;1900000;0;Ya;0;Ya;Ya;0;;0;;1900000;;;0;0
+415;Lainnya;;"Speaker advance k 1812";;;2105000;2500000;2500000;0;Ya;0;Ya;Ya;0;;0;;2500000;;;0;0
+416;Lainnya;;"Speaker advance k-1506";;;1270000;1400000;1400000;0;Ya;0;Ya;Ya;0;;0;;1400000;;;0;0
+417;Lainnya;;"Speaker gmc 8818BT";;;225000;300000;300000;0;Ya;0;Ya;Ya;0;;0;;300000;;;0;0
+418;Lainnya;;"Speaker guling advance 101bt";;;207000;275000;275000;0;Ya;0;Ya;Ya;0;;0;;275000;;;0;0
+419;Lainnya;;"Speaker guling advance 102bt";;;265000;350000;350000;0;Ya;0;Ya;Ya;0;;0;;350000;;;0;0
+420;Lainnya;;"Speaker jam fleco A20";;;60500;85000;85000;0;Ya;0;Ya;Ya;0;;0;;85000;;;0;0
+421;Lainnya;;"Speaker komputer advance dua050";;;65000;90000;90000;0;Ya;0;Ya;Ya;0;;0;;90000;;;0;0
+422;Lainnya;;"Speaker komputer advance duo026";;;65000;100000;100000;0;Ya;0;Ya;Ya;0;;0;;100000;;;0;0
+423;Lainnya;;"Speaker Polytron 8EF22";;;1595000;1750000;1750000;0;Ya;0;Ya;Ya;0;;0;;1750000;;;0;0
+424;Lainnya;;"Speaker Polytron 8FF22";;;1650000;1850000;1850000;0;Ya;0;Ya;Ya;0;;0;;1850000;;;0;0
+425;Lainnya;;"Speaker Polytron pas 8E20";;;1490000;1700000;1700000;0;Ya;0;Ya;Ya;0;;0;;1700000;;;0;0
+426;Lainnya;;"Stand fan gmc 317";;;210000;250000;250000;0;Ya;0;Ya;Ya;0;;0;;250000;;;0;0
+427;Lainnya;;"Stand fan gmc 328";;;272500;350000;350000;0;Ya;0;Ya;Ya;0;;0;;350000;;;0;0
+428;Lainnya;;"Stand fan gmc bm 728 18 inch";;;260000;350000;350000;0;Ya;0;Ya;Ya;0;;0;;350000;;;0;0
+429;Lainnya;;"Stik lampu 8 jari";;;35000;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+430;Lainnya;;"Tatakan kompor segi 4";;;12500;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+431;Lainnya;;"Teko listrik myvo/ardo mt18";;;62000;100000;100000;0;Ya;0;Ya;Ya;0;;0;;100000;;;0;0
+432;Lainnya;;"Terminal arde myvo 3ML2";;;15000;25000;25000;0;Ya;0;Ya;Ya;0;;0;;25000;;;0;0
+433;Lainnya;;"Terminal arde myvo 3ML3";;;16000;26000;26000;0;Ya;0;Ya;Ya;0;;0;;26000;;;0;0
+434;Lainnya;;"Terminal arde myvo 3ML4";;;17000;27000;27000;0;Ya;0;Ya;Ya;0;;0;;27000;;;0;0
+435;Lainnya;;"Terminal arde myvo 3ML5";;;18000;30000;30000;0;Ya;0;Ya;Ya;0;;0;;30000;;;0;0
+436;Lainnya;;"Terminal arde myvo 5ML2";;;19000;30000;30000;0;Ya;0;Ya;Ya;0;;0;;30000;;;0;0
+437;Lainnya;;"Timbangan dapur digital gsf 4405";;;37000;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+438;Lainnya;;"Timbangan emas";;;41000;70000;70000;0;Ya;0;Ya;Ya;0;;0;;70000;;;0;0
+439;Lainnya;;"Timbangan emas lesindo";;;38500;75000;75000;0;Ya;0;Ya;Ya;0;;0;;75000;;;0;0
+440;Lainnya;;"Timbangan kue ken Master 2,3,5 kg";;;30000;50000;50000;0;Ya;0;Ya;Ya;0;;0;;50000;;;0;0
+441;Lainnya;;"Tofuda steker arde kontra t 201";;;5000;10000;10000;0;Ya;0;Ya;Ya;0;;0;;10000;;;0;0
+442;Lainnya;;"Tv advance 24 android ";;;1180000;1350000;1350000;0;Ya;0;Ya;Ya;0;;0;;1350000;;;0;0
+443;Lainnya;;"Tv advance 32 android ";;;1585000;1800000;1800000;0;Ya;1;Ya;Ya;0;;0;;1800000;;;0;0
+444;Lainnya;;"Tv aqua 32K70M";;;1480000;1600000;1600000;0;Ya;0;Ya;Ya;0;;0;;1600000;;;0;0
+445;Lainnya;;"Tv changhong L24G5W";;;1220000;1300000;1300000;0;Ya;3;Ya;Ya;0;;0;;1300000;;;0;4
+446;Lainnya;;"Tv changhong L32G5W";;;1490000;1600000;1600000;0;Ya;0;Ya;Ya;0;;0;;1600000;;;0;0
+447;Lainnya;;"Tv changhong LC32G7N";;;1890000;2100000;2100000;0;Ya;0;Ya;Ya;0;;0;;2100000;;;0;0
+448;Lainnya;;"Tv ikedo 20 inch";;;850000;900000;900000;0;Ya;0;Ya;Ya;0;;0;;900000;;;0;0
+449;Lainnya;;"Tv LG 32 32LQ630BPSA";;;2240000;2300000;2300000;0;Ya;0;Ya;Ya;0;;0;;2300000;;;0;0
+450;Lainnya;;"Tv LG 32 LM550BPTA";;;1760000;1850000;1850000;0;Ya;0;Ya;Ya;0;;0;;1850000;;;0;0
+451;Lainnya;;"Tv LG 32LQ630BPSA";;;2130000;2350000;2350000;0;Ya;0;Ya;Ya;0;;0;;2350000;;;0;0
+452;Lainnya;;"Tv LG 43LM5500PTA";;;2770000;3000000;3000000;0;Ya;0;Ya;Ya;0;;0;;3000000;;;0;0
+453;Lainnya;;"Tv panasonic 43NX600G";;;3950000;4200000;4200000;0;Ya;0;Ya;Ya;0;;0;;4200000;;;0;0
+454;Lainnya;;"TV Polytron 24V123";;;1380000;1500000;1500000;0;Ya;3;Ya;Ya;0;;0;;1500000;;;0;0
+455;Lainnya;;"Tv Polytron 24V1853";;;1235000;1350000;1350000;0;Ya;6;Ya;Ya;0;;0;;1350000;;;0;5
+456;Lainnya;;"Tv Polytron 24V223";;;1395000;1500000;1500000;0;Ya;0;Ya;Ya;0;;0;;1500000;;;0;0
+457;Lainnya;;"Tv Polytron 32 V1753";;;1560000;1650000;1650000;0;Ya;0;Ya;Ya;0;;0;;1650000;;;0;0
+458;Lainnya;;"Tv Polytron 32AG5759";;;2115000;2200000;2200000;0;Ya;0;Ya;Ya;0;;0;;2200000;;;0;0
+459;Lainnya;;"Tv Polytron 32BG9058 ANDROID SOUNDBAR";;;2365000;2600000;2600000;0;Ya;0;Ya;Ya;0;;0;;2600000;;;0;0
+460;Lainnya;;"Tv Polytron 32BV1558 soundbar";;;1900000;2000000;2000000;0;Ya;0;Ya;Ya;0;;0;;2000000;;;0;0
+461;Lainnya;;"Tv Polytron 32RG9059 ANDROID ";;;2200000;2400000;2400000;0;Ya;0;Ya;Ya;0;;0;;2400000;;;0;0
+462;Lainnya;;"Tv Polytron 32v1853";;;1535000;1700000;1700000;0;Ya;4;Ya;Ya;0;;0;;1700000;;;0;4
+463;Lainnya;;"Tv Polytron 43RG9059 ANDROID ";;;3155000;3300000;3300000;0;Ya;0;Ya;Ya;0;;0;;3300000;;;0;0
+464;Lainnya;;"Tv Polytron speaker 1855";;;1740000;1850000;1850000;0;Ya;0;Ya;Ya;0;;0;;1850000;;;0;0
+465;Lainnya;;"Tv Samsung 32T4003";;;1600000;1700000;1700000;0;Ya;4;Ya;Ya;0;;0;;1700000;;;0;4
+466;Lainnya;;"Tv Samsung 32T4503";;;2290000;2400000;2400000;0;Ya;0;Ya;Ya;0;;0;;2400000;;;0;0
+467;Lainnya;;"Tv Samsung 32T4503";;;2270000;2400000;2400000;0;Ya;0;Ya;Ya;0;;0;;2400000;;;0;0
+468;Lainnya;;"Tv Samsung 43DU7000";;;3950000;4200000;4200000;0;Ya;0;Ya;Ya;0;;0;;4200000;;;0;0
+469;Lainnya;;"Tv sharp 24";;;1250000;1350000;1350000;0;Ya;0;Ya;Ya;0;;0;;1350000;;;0;0
+470;Lainnya;;"Tv sharp 32";;;1540000;1650000;1650000;0;Ya;0;Ya;Ya;0;;0;;1650000;;;0;0
+471;Lainnya;;"Tv Sharp 32EG1l";;;2260000;2350000;2350000;0;Ya;0;Ya;Ya;0;;0;;2350000;;;0;0
+472;Lainnya;;"Tv Sharp 32GH3000I";;;2275000;2400000;2400000;0;Ya;0;Ya;Ya;0;;0;;2400000;;;0;0
+473;Lainnya;;"Tv Sharp 42EG1l";;;3250000;3500000;3500000;0;Ya;0;Ya;Ya;0;;0;;3500000;;;0;0
+474;Lainnya;;"Tv sharp c42dd1l";;;2660000;2750000;2750000;0;Ya;3;Ya;Ya;0;;0;;2750000;;;0;1
+475;Lainnya;;"Tv valid 24 inch ";;;1000000;1100000;1100000;0;Ya;0;Ya;Ya;0;;0;;1100000;;;0;0
+476;Lainnya;;"Vioda blender stainless grinder 2";;;100000;120000;120000;0;Ya;0;Ya;Ya;0;;0;;120000;;;0;0
+477;Lainnya;;"Visalux kabel setrika 2 kabel 10a";;;14500;30000;30000;0;Ya;0;Ya;Ya;0;;0;;30000;;;0;0
+478;Lainnya;;"Visalux kabel setrika 3 kabel 16a";;;19500;35000;35000;0;Ya;0;Ya;Ya;0;;0;;35000;;;0;0
+479;Lainnya;;"Wall fan vitara 1207";;;130000;150000;150000;0;Ya;0;Ya;Ya;0;;0;;150000;;;0;0
+480;Lainnya;;"Wireless gmc 897YBT PRO";;;662000;700000;700000;0;Ya;0;Ya;Ya;0;;0;;700000;;;0;0
+481;Lainnya;;"Wireless gmc PRO888QBT";;;765000;800000;800000;0;Ya;0;Ya;Ya;0;;0;;800000;;;0;0
+482;Lampu;;"LED Pian manis 10";;;12500;20000;20000;0;Ya;10;Ya;Ya;0;;0;;20000;;;0;0
+483;Lampu;;"LED Pian manis 15";;;18000;25000;25000;0;Ya;10;Ya;Ya;0;;0;;25000;;;0;0
+484;Lampu;;"LED Pian manis 20";;;22500;30000;30000;0;Ya;10;Ya;Ya;0;;0;;30000;;;0;0
+485;Lampu;;"LED Pian manis 30";;;32500;40000;40000;0;Ya;5;Ya;Ya;0;;0;;40000;;;0;0
+486;Lampu;;"LED Pian manis 40";;;44500;55000;55000;0;Ya;5;Ya;Ya;0;;0;;55000;;;0;0
+487;Lampu;;"LED Pian manis 5";;;9250;15000;15000;0;Ya;10;Ya;Ya;0;;0;;15000;;;0;0
+488;Lampu;;"LED Pian manis 50";;;55000;65000;65000;0;Ya;5;Ya;Ya;0;;0;;65000;;;0;0
+489;Lampu;;"Myvo Chivas biru 10y";;;35000;50000;50000;0;Ya;3;Ya;Ya;0;;0;;50000;;;0;0
+490;Lampu;;"Myvo Chivas merah 10y";;;35000;50000;50000;0;Ya;3;Ya;Ya;0;;0;;50000;;;0;0
+491;Lampu;;"Myvo Chivas pink 10y";;;35000;50000;50000;0;Ya;3;Ya;Ya;0;;0;;50000;;;0;0
+492;Lampu;;"Myvo Chivas ww 10y";;;35000;50000;50000;0;Ya;3;Ya;Ya;0;;0;;50000;;;0;0
+493;"Magic com";;"Advance mini G08 0,8L";;;152500;200000;200000;0;Ya;6;Ya;Ya;0;;0;;200000;;;0;0
+494;"Magic com";;"Panasonic 218";;;622500;700000;700000;0;Ya;2;Ya;Ya;0;;0;;700000;;;0;0
+495;MCB;;"MG biru 20A";;;16500;25000;25000;0;Ya;5;Ya;Ya;0;;0;;25000;;;0;0
+496;MCB;;"MG biru 25A";;;16500;25000;25000;0;Ya;5;Ya;Ya;0;;0;;25000;;;0;0
+497;MCB;;"MG biru 32A";;;16500;25000;25000;0;Ya;5;Ya;Ya;0;;0;;25000;;;0;0
+498;Microphone;;"MC ADVANCE WIRELESS 101 GOLD - P";;;103000;120000;120000;0;Ya;3;Ya;Ya;0;;0;;120000;;;0;0
+499;Microphone;;"MC ADVANCE WIRELESS 102 - P";;;125000;145000;145000;0;Ya;3;Ya;Ya;0;;0;;145000;;;0;0
+500;Microphone;;"MC ADVANCE WIRELESS 206 - P";;;190000;220000;220000;0;Ya;2;Ya;Ya;0;;0;;220000;;;0;0
+501;"Parabola ";;C2000;;;300000;330000;330000;0;Ya;20;Ya;Ya;0;;0;;330000;;;0;0
+502;"Parabola ";;"Lg sat";;;300000;330000;330000;0;Ya;20;Ya;Ya;0;;0;;330000;;;0;0
+503;"Parabola ";;"Lg sat 60cm";;;150000;200000;200000;0;Ya;9;Ya;Ya;0;;0;;200000;;;0;0
+504;"Parabola ";;"Lnbf lg sat ku band 1";;;25000;40000;40000;0;Ya;8;Ya;Ya;0;;0;;40000;;;0;0
+505;"Parabola ";;"Nex hitam ";;;292500;330000;330000;0;Ya;5;Ya;Ya;0;;0;;330000;;;0;0
+506;"Parabola ";;"Nex kuning ";;;292500;330000;330000;0;Ya;10;Ya;Ya;0;;0;;330000;;;0;0
+507;"Presto ";;"Maxim 4L ";;;288000;320000;320000;0;Ya;4;Ya;Ya;0;;0;;320000;;;0;0
+508;"Presto ";;"Maxim 7L";;;374000;420000;420000;0;Ya;4;Ya;Ya;0;;0;;420000;;;0;0
+509;"Raket nyamuk ";;"RAKET NYAMUK AOKI 889 NEW";;;48000;60000;60000;0;Ya;2;Ya;Ya;0;;0;;60000;;;0;0
+510;"Raket nyamuk ";;"RAKET NYAMUK AOKI 889 NEW";;;48000;60000;60000;0;Ya;2;Ya;Ya;0;;0;;60000;;;0;0
+511;"Regulator ";;"Caisar smart";;;33000;50000;50000;0;Ya;10;Ya;Ya;0;;0;;50000;;;0;0
+512;"Regulator ";;"REGULATOR DESTEC U12RM - P";;;100500;120000;120000;0;Ya;10;Ya;Ya;0;;0;;120000;;;0;0
+513;"Regulator ";;"Regulator NIS Kepala";;;67500;80000;80000;0;Ya;10;Ya;Ya;0;;0;;80000;;;0;0
+514;"Regulator ";;"REGULATOR STARCAM KEPALA SC - T12RM - P";;;105500;125000;125000;0;Ya;5;Ya;Ya;0;;0;;125000;;;0;0
+515;"Regulator ";;"Regulator WINGAS 193M";;;56000;70000;70000;0;Ya;5;Ya;Ya;0;;0;;70000;;;0;0
+516;"Regulator ";;"Regulator WINGAS W900 A - P";;;104000;120000;120000;0;Ya;10;Ya;Ya;0;;0;;120000;;;0;0
+517;"Regulator ";;"Regulator WINGAS W900 MTR+SELANG - P";;;147500;160000;160000;0;Ya;5;Ya;Ya;0;;0;;160000;;;0;0
+518;"Regulator ";;"Win gas W900";;;104000;130000;130000;0;Ya;5;Ya;Ya;0;;0;;130000;;;0;0
+519;"Regulator ";;"Win gas W900+selang";;;147500;170000;170000;0;Ya;5;Ya;Ya;0;;0;;170000;;;0;0
+520;"Setrika ";;"Panasonic 22";;;385000;430000;430000;0;Ya;4;Ya;Ya;0;;0;;430000;;;0;0
+521;"Setrika ";;"Panasonic 317";;;285000;325000;325000;0;Ya;4;Ya;Ya;0;;0;;325000;;;0;0
+522;Showcase;;Agate300r;;;3670000;3850000;3850000;0;Ya;2;Ya;Ya;0;;0;;3850000;;;0;0
+523;Showcase;;Aqb231go;;;3540000;3750000;3750000;0;Ya;1;Ya;Ya;0;;0;;3750000;;;0;0
+524;Showcase;;"Maspion 180nd";;;2825000;2950000;2950000;0;Ya;2;Ya;Ya;0;;0;;2950000;;;0;0
+525;Showcase;;"Polytron 237";;;3700000;3850000;3850000;0;Ya;2;Ya;Ya;0;;0;;3850000;;;0;0
+526;Showcase;;Scn187;;;3415000;3600000;3600000;0;Ya;2;Ya;Ya;0;;0;;3600000;;;0;0
+527;Speaker;;"Advance 104BT";;;432000;500000;500000;0;Ya;1;Ya;Ya;0;;0;;500000;;;0;0
+528;Speaker;;"Advance 105BT";;;580000;650000;650000;0;Ya;1;Ya;Ya;0;;0;;650000;;;0;0
+529;Speaker;;"Advance 12 inch T105BT MC WIRELESS ";;;635000;750000;750000;0;Ya;2;Ya;Ya;0;;0;;750000;;;0;0
+530;Speaker;;"Advance ks1221";;;700000;800000;800000;0;Ya;1;Ya;Ya;0;;0;;800000;;;0;0
+531;Speaker;;"Advance ks2615";;;800000;900000;900000;0;Ya;1;Ya;Ya;0;;0;;900000;;;0;0
+532;Speaker;;"Advance s120";;;600000;700000;700000;0;Ya;1;Ya;Ya;0;;0;;700000;;;0;0
+533;Speaker;;FlacoF931CB;;;50500;75000;75000;0;Ya;2;Ya;Ya;0;;0;;75000;;;0;0
+534;Speaker;;Pas8e10;;;865000;930000;930000;0;Ya;2;Ya;Ya;0;;0;;930000;;;0;0
+535;Speaker;;Pas8e12;;;895000;1790000;1790000;0;Ya;0;Ya;Ya;0;;0;;1790000;;;0;0
+536;Speaker;;Pas8ff28;;;1755000;1850000;1850000;0;Ya;2;Ya;Ya;0;;0;;1850000;;;0;0
+537;Speaker;;"Polytron pas10df38";;;3400000;3600000;3600000;0;Ya;2;Ya;Ya;0;;0;;3600000;;;0;0
+538;Speaker;;"SPEAKER FLECO 4INCH F200 + MCF";;;132000;150000;150000;0;Ya;2;Ya;Ya;0;;0;;150000;;;0;0
+539;Speaker;;"SPEAKER FLECO F418B";;;65000;80000;80000;0;Ya;2;Ya;Ya;0;;0;;80000;;;0;0
+540;Speaker;;"SPEAKER FLECO F833 RGB";;;96000;110000;110000;0;Ya;3;Ya;Ya;0;;0;;110000;;;0;0
+541;Speaker;;"SPEAKER FLECO F931 CB";;;50500;65000;65000;0;Ya;2;Ya;Ya;0;;0;;65000;;;0;0
+542;Speaker;;"SPEAKER FLECO K12 / K22 + 2MC";;;120000;140000;140000;0;Ya;2;Ya;Ya;0;;0;;140000;;;0;0
+543;Speaker;;"SPEAKER GULING ADVANCE 104 BT - P";;;432000;450000;450000;0;Ya;2;Ya;Ya;0;;0;;450000;;;0;0
+544;Teko;;"Sqrs muxindo";;;63000;90000;90000;0;Ya;4;Ya;Ya;0;;0;;90000;;;0;0
+545;Timbangan;;"TIMBANGAN KUE + MANGKOK FLECO F109";;;82000;95000;95000;0;Ya;5;Ya;Ya;0;;0;;95000;;;0;0
+546;Timbangan;;"Timbangan Kue Digital 10 KG";;;24000;35000;35000;0;Ya;5;Ya;Ya;0;;0;;35000;;;0;0
+547;Tv;;"Advance 24 android 2430";;;1225000;1350000;1350000;0;Ya;2;Ya;Ya;0;;0;;1350000;;;0;0
+548;Tv;;"Akari at5532";;;1850000;1915000;1915000;0;Ya;2;Ya;Ya;0;;0;;1915000;;;0;0
+549;Tv;;"Aqua 32k701af";;;1960000;2100000;2100000;0;Ya;2;Ya;Ya;0;;0;;2100000;;;0;0
+550;Tv;;"LG 32LM550bpta";;;1600000;1700000;1700000;0;Ya;2;Ya;Ya;0;;0;;1700000;;;0;0
+551;Tv;;"LG 32lr650";;;2180000;2250000;2250000;0;Ya;4;Ya;Ya;0;;0;;2250000;;;0;0
+552;Tv;;"LG ua75";;;4038000;4100000;4100000;0;Ya;1;Ya;Ya;0;;0;;4100000;;;0;0
+553;"Tv box ";;"Android noise";;;253000;300000;300000;0;Ya;3;Ya;Ya;0;;0;;300000;;;0;0
+554;"Tv box ";;"TV BOX ANDROID ADVANCE ATB 01 - P";;;277500;300000;300000;0;Ya;2;Ya;Ya;0;;0;;300000;;;0;0
